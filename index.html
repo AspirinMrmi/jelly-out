@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#FFF6EC" />
+    <title>果冻溜溜 Jelly Out!</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        -webkit-tap-highlight-color: transparent;
+        user-select: none;
+        -webkit-user-select: none;
+      }
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: radial-gradient(circle at 50% 20%, #fff9f2 0%, #ffe9d6 60%, #ffd8be 100%);
+        font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB',
+          'Microsoft YaHei', sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #app-shell {
+        position: relative;
+        width: 100vw;
+        height: 100dvh;
+        max-width: 460px;
+        max-height: 920px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      @media (min-width: 500px) {
+        #app-shell {
+          height: min(94dvh, 880px);
+          width: calc(min(94dvh, 880px) * 0.51);
+          min-width: 375px;
+          border-radius: 36px;
+          box-shadow: 0 24px 60px rgba(120, 62, 28, 0.18),
+            0 0 0 8px rgba(255, 255, 255, 0.78);
+          overflow: hidden;
+        }
+      }
+      canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+        touch-action: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app-shell">
+      <canvas id="game-canvas"></canvas>
+    </div>
+    <script type="module" src="/src/webEntry.ts"></script>
+  </body>
+</html>

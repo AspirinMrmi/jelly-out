@@ -1,0 +1,21 @@
+{
+  "name": "jelly-out",
+  "version": "0.1.0",
+  "private": true,
+  "description": "果冻溜溜 (Jelly Out!) — 空间方向解堵 × 7格缓冲槽三消 (Web + 微信小游戏双端工程)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "build:wx": "tsc --noEmit && node scripts/build-wx.mjs",
+    "build:all": "npm run build && npm run build:wx",
+    "verify": "npx tsx scripts/verify-levels.ts",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0"
+  }
+}
